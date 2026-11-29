@@ -319,7 +319,7 @@
     }
    },
    "first_seen": "2026-09-02T16:58:25+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "New York Jets vs Denver Broncos"
   },
   "01a062b4-920c-75dd-8225-b22e58f2f0be": {
@@ -348,7 +348,7 @@
     }
    },
    "first_seen": "2026-09-03T18:05:28+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Quinn Lemley's \"Swinging Hot Tomato\""
   },
   "01a0683c-6ae2-7148-b626-bbb838737791": {
@@ -414,12 +414,12 @@
   "01a083c9-7c38-7159-8d65-e18fd00266ff": {
    "dates": {
     "2026-11-29 14:30": {
-     "avail": 6,
+     "avail": 5,
      "first_seen": "2026-11-24T01:44:23+00:00"
     }
    },
    "first_seen": "2026-09-09T04:51:37+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "The Hope Theory"
   },
   "01a086dd-c2c2-7c41-a68a-14baacf7eec5": {
@@ -845,12 +845,13 @@
   "01a0f30b-04f1-7eb2-9195-3c55c594f831": {
    "dates": {
     "2026-11-29 19:30": {
-     "avail": 0,
+     "alerted_at": "2026-11-29T10:26:58+00:00",
+     "avail": 2,
      "first_seen": "2026-11-28T21:20:28+00:00"
     }
    },
    "first_seen": "2026-09-30T20:05:09+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "COPPERFIELD: The New Musical"
   },
   "01a0f32e-ac43-7641-9664-b5a551db9aac": {
@@ -1018,7 +1019,7 @@
     }
    },
    "first_seen": "2026-10-03T14:53:01+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "DCINY: Jubilaeum Holiday Gala at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a1020b-e0d3-77ca-aa41-3c80965f8c75": {
@@ -1115,12 +1116,12 @@
    "dates": {
     "2026-11-30 20:00": {
      "alerted_at": "2026-11-16T17:28:37+00:00",
-     "avail": 68,
+     "avail": 70,
      "first_seen": "2026-10-03T18:20:26+00:00"
     }
    },
    "first_seen": "2026-10-03T18:20:26+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "16th Annual Christmas in New York at Stern Audiorium/Perelman Stage at Carnegie Hall"
   },
   "01a102e6-32fd-7cb3-8a83-d7d1bfdb97f7": {
@@ -1618,7 +1619,7 @@
     }
    },
    "first_seen": "2026-10-15T19:55:34+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Waiting for Lefty"
   },
   "01a144e2-54ce-77a7-959f-ce687f695ae7": {
@@ -1774,7 +1775,7 @@
     }
    },
    "first_seen": "2026-10-20T14:43:28+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "William Suh, cello"
   },
   "01a1599c-2906-79b6-bb80-5cd83c726b89": {
@@ -1786,7 +1787,7 @@
     }
    },
    "first_seen": "2026-10-20T14:43:28+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Zachary Wilder & Rob Mounsey"
   },
   "01a159ee-e316-7f04-b34a-6ff19f86b080": {
@@ -1819,7 +1820,7 @@
     }
    },
    "first_seen": "2026-10-21T14:37:51+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "ROYAL THEATRICAL MALE REVUE "
   },
   "01a15ec3-56fa-7278-8385-49c060c897da": {
@@ -2104,7 +2105,7 @@
    "dates": {
     "2026-11-29 13:30": {
      "alerted_at": "2026-11-29T02:16:06+00:00",
-     "avail": 1,
+     "avail": 0,
      "first_seen": "2026-11-27T15:18:31+00:00"
     },
     "2026-11-29 19:30": {
@@ -2113,7 +2114,7 @@
     }
    },
    "first_seen": "2026-10-27T20:39:15+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "We'll See"
   },
   "01a17f1f-3904-769f-9805-d25b621d10da": {
@@ -2208,7 +2209,7 @@
     }
    },
    "first_seen": "2026-10-28T16:33:22+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Joie Bianco Trio"
   },
   "01a18362-3a5a-740c-b67f-db7f647e0714": {
@@ -2483,7 +2484,7 @@
     }
    },
    "first_seen": "2026-11-05T16:42:12+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Jack Frost Saves Christmas"
   },
   "01a1b0da-08c1-7d87-b33f-c243dbc966f8": {
@@ -2601,7 +2602,7 @@
     }
    },
    "first_seen": "2026-11-09T19:09:34+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "DRMAGDN + INViDA - A VERY EDM XMAS RAVE "
   },
   "01a1c13f-461a-7e42-84f9-a9215aba529b": {
@@ -2624,7 +2625,7 @@
     }
    },
    "first_seen": "2026-11-09T19:09:34+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Jillian Laurain"
   },
   "01a1c252-4616-70d9-b39e-ed9829e71948": {
@@ -2748,7 +2749,7 @@
     }
    },
    "first_seen": "2026-11-16T17:28:37+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Ill Winds"
   },
   "01a1e52c-ece6-74fd-b9e8-ba3e216a63a9": {
@@ -2759,7 +2760,7 @@
     }
    },
    "first_seen": "2026-11-16T17:28:37+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "A Night of Cool"
   },
   "01a1e52e-e9a2-7bcd-85d5-d3ba2d31e91c": {
@@ -2794,7 +2795,7 @@
     }
    },
    "first_seen": "2026-11-18T00:01:17+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": " The Nutcracker & A Visit to Toyland"
   },
   "01a1eabe-8148-7168-8055-82b7b12eae47": {
@@ -2815,7 +2816,7 @@
     }
    },
    "first_seen": "2026-11-20T23:23:35+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "The King's Critique"
   },
   "01a1ef22-9380-79f7-83a8-8c933779627e": {
@@ -2869,7 +2870,7 @@
     }
    },
    "first_seen": "2026-11-20T01:52:47+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "A Kidman Carol"
   },
   "01a1fa80-a2e7-7a90-bc4e-430deff07fa7": {
@@ -2909,18 +2910,18 @@
     }
    },
    "first_seen": "2026-11-21T19:36:23+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Steve Earle, Christina Baker Kline, and Jana Prikryl: Muldoon’s Picnic"
   },
   "01a1fe56-9500-7398-b4f0-cd3ec11ed83d": {
    "dates": {
     "2026-12-14 19:30": {
-     "avail": 22,
+     "avail": 21,
      "first_seen": "2026-11-21T19:36:23+00:00"
     }
    },
    "first_seen": "2026-11-21T19:36:23+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Arthur Sze, Ilya Kaminsky, Daniel Mendelsohn, and Paul Muldoon: Transient Worlds — An Evening of Poetry in Translation"
   },
   "01a1fe5c-a8c2-7576-ae8e-bbe47811c8de": {
@@ -2931,7 +2932,7 @@
     }
    },
    "first_seen": "2026-11-21T19:36:23+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "The Art of Mah Jongg: An Afternoon of Gameplay, Strategy — and Shopping!"
   },
   "01a1fe66-9668-780a-8989-fd88508e11aa": {
@@ -2960,29 +2961,29 @@
     }
    },
    "first_seen": "2026-11-24T01:44:23+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": " LPR Presents: Ana Gasteyer Sugar & Booze Holiday Spectacular"
   },
   "01a20ed5-869d-740c-8e23-03511c6a9426": {
    "dates": {
     "2026-12-09 18:00": {
-     "avail": 158,
+     "avail": 154,
      "first_seen": "2026-11-24T21:29:27+00:00"
     }
    },
    "first_seen": "2026-11-24T21:29:27+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Global Social Impact Awards at Stern Auditorium at Carnegie Hall"
   },
   "01a2137d-0ef8-753d-a722-08c70410139e": {
    "dates": {
     "2026-12-05 20:00": {
-     "avail": 55,
+     "avail": 54,
      "first_seen": "2026-11-25T23:20:37+00:00"
     }
    },
    "first_seen": "2026-11-25T23:20:37+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "LOVE ACTUALLY - Live in Concert"
   },
   "01a213a4-5f96-7e60-9fa5-31ba6a1f9581": {
@@ -2993,7 +2994,7 @@
     }
    },
    "first_seen": "2026-11-25T23:20:37+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Hoffman Reading Series - Jimi Darkness - Alcoholic Superhero"
   },
   "01a213a6-5a44-7a95-86ba-9be1bf98e203": {
@@ -3004,7 +3005,7 @@
     }
    },
    "first_seen": "2026-11-25T23:20:37+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "La Viole d'Or"
   },
   "01a213b0-e4b1-7df4-8200-d83213af302b": {
@@ -3015,7 +3016,7 @@
     }
    },
    "first_seen": "2026-11-25T23:20:37+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Hoffman Reading Series - Step 9- A Christmas Carol"
   },
   "01a213b2-37d3-7299-8f23-a2f63a763dd8": {
@@ -3028,12 +3029,12 @@
    "dates": {
     "2026-11-30 19:30": {
      "alerted_at": "2026-11-28T21:20:28+00:00",
-     "avail": 46,
+     "avail": 43,
      "first_seen": "2026-11-25T23:20:37+00:00"
     }
    },
    "first_seen": "2026-11-25T23:20:37+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Little Black Book "
   },
   "01a22324-ccb0-794d-9e0b-da4ae18db61d": {
@@ -3044,7 +3045,7 @@
     }
    },
    "first_seen": "2026-11-28T21:20:28+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Just Me & The Crone Barrier"
   },
   "48015": {
@@ -3074,7 +3075,7 @@
     }
    },
    "first_seen": "2026-09-28T18:46:46+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Katsura Sunshine's Rakugo"
   },
   "50857": {
@@ -3155,7 +3156,7 @@
     }
    },
    "first_seen": "2026-09-02T16:58:25+00:00",
-   "last_seen": "2026-11-29T02:25:40+00:00",
+   "last_seen": "2026-11-29T10:36:30+00:00",
    "name": "Birdland Latin Jazz Orchestra"
   },
   "51922": {
@@ -3183,5 +3184,5 @@
    "name": "Pasquale Grasso Trio"
   }
  },
- "updated_at": "2026-11-29T02:25:40+00:00"
+ "updated_at": "2026-11-29T10:36:30+00:00"
 }
