@@ -11,11 +11,6 @@
   },
   "019e4ffe-6f8d-7f61-b379-34f61011f04b": {
    "dates": {
-    "2026-12-15 21:30": {
-     "alerted_at": "2026-12-14T16:17:30+00:00",
-     "avail": 1,
-     "first_seen": "2026-12-05T20:53:55+00:00"
-    },
     "2026-12-16 21:30": {
      "avail": 0,
      "first_seen": "2026-12-05T20:53:55+00:00"
@@ -34,7 +29,7 @@
     }
    },
    "first_seen": "2026-12-05T20:53:55+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Stacey Kent"
   },
   "019e6a5e-bec2-7ee3-b6f3-ceb508df2777": {
@@ -1083,7 +1078,7 @@
     }
    },
    "first_seen": "2026-10-03T14:53:01+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Reading Series: \"Listen, Nevermind\" by Hank Azaria, directed by Sean Daniels"
   },
   "01a1023b-72ae-7c61-8a35-3b3c640cb3ca": {
@@ -1761,7 +1756,7 @@
     }
    },
    "first_seen": "2026-10-20T14:43:28+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Zachary Wilder & Rob Mounsey"
   },
   "01a159ee-e316-7f04-b34a-6ff19f86b080": {
@@ -1794,7 +1789,7 @@
     }
    },
    "first_seen": "2026-10-21T14:37:51+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "ROYAL THEATRICAL MALE REVUE "
   },
   "01a15ec3-56fa-7278-8385-49c060c897da": {
@@ -2165,7 +2160,7 @@
     }
    },
    "first_seen": "2026-10-28T16:40:44+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "What White People Wanted To Know About Black People So They watched Bill Cosby"
   },
   "01a18398-c685-722d-9f54-1e30f6f8cd6c": {
@@ -2542,7 +2537,7 @@
     }
    },
    "first_seen": "2026-11-09T19:09:34+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "DRMAGDN + INViDA - A VERY EDM XMAS RAVE "
   },
   "01a1c13f-461a-7e42-84f9-a9215aba529b": {
@@ -2720,9 +2715,26 @@
    "name": "Deepa Johnny & Jonathan Ware Deepa Johnny  Mezzo-Soprano Jonathan Ware  Piano "
   },
   "01a1eb06-018c-716e-86c5-af95f37e803d": {
-   "dates": {},
+   "dates": {
+    "2026-12-16 14:00": {
+     "avail": 25,
+     "first_seen": "2026-12-16T06:07:26+00:00"
+    },
+    "2026-12-16 19:00": {
+     "avail": 18,
+     "first_seen": "2026-12-16T06:07:26+00:00"
+    },
+    "2026-12-17 19:00": {
+     "avail": 28,
+     "first_seen": "2026-12-16T06:07:26+00:00"
+    },
+    "2026-12-18 19:00": {
+     "avail": 16,
+     "first_seen": "2026-12-16T06:07:26+00:00"
+    }
+   },
    "first_seen": "2026-11-20T23:23:35+00:00",
-   "last_seen": "2026-12-13T10:08:38+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "The King's Critique"
   },
   "01a1ef22-9380-79f7-83a8-8c933779627e": {
@@ -2762,9 +2774,14 @@
    "name": "A Kidman Carol"
   },
   "01a1fa80-a2e7-7a90-bc4e-430deff07fa7": {
-   "dates": {},
+   "dates": {
+    "2026-12-17 14:00": {
+     "avail": 3,
+     "first_seen": "2026-12-16T06:07:26+00:00"
+    }
+   },
    "first_seen": "2026-11-20T23:23:35+00:00",
-   "last_seen": "2026-12-13T10:08:38+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Fantasma"
   },
   "01a1fa91-5f0e-7b2a-a43a-5bac664a3bad": {
@@ -2792,12 +2809,7 @@
    "name": "Steve Earle, Christina Baker Kline, and Jana Prikryl: Muldoon’s Picnic"
   },
   "01a1fe56-9500-7398-b4f0-cd3ec11ed83d": {
-   "dates": {
-    "2026-12-14 19:30": {
-     "avail": 21,
-     "first_seen": "2026-11-21T19:36:23+00:00"
-    }
-   },
+   "dates": {},
    "first_seen": "2026-11-21T19:36:23+00:00",
    "last_seen": "2026-12-14T16:27:07+00:00",
    "name": "Arthur Sze, Ilya Kaminsky, Daniel Mendelsohn, and Paul Muldoon: Transient Worlds — An Evening of Poetry in Translation"
@@ -2858,12 +2870,12 @@
   "01a213b0-e4b1-7df4-8200-d83213af302b": {
    "dates": {
     "2026-12-17 19:00": {
-     "avail": 16,
+     "avail": 17,
      "first_seen": "2026-11-25T23:20:37+00:00"
     }
    },
    "first_seen": "2026-11-25T23:20:37+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Hoffman Reading Series - Step 9- A Christmas Carol"
   },
   "01a213b2-37d3-7299-8f23-a2f63a763dd8": {
@@ -2915,12 +2927,12 @@
      "first_seen": "2026-12-15T12:44:16+00:00"
     },
     "2026-12-20 15:00": {
-     "avail": 5,
+     "avail": 3,
      "first_seen": "2026-12-15T12:44:16+00:00"
     }
    },
    "first_seen": "2026-11-29T18:47:27+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "King Ludd's Revenge"
   },
   "01a22831-f043-7afd-9689-49762f96d1fd": {
@@ -3010,7 +3022,7 @@
   "01a23387-9740-7750-9ded-b8aba1bc167a": {
    "dates": {
     "2026-12-16 19:00": {
-     "avail": 12,
+     "avail": 13,
      "first_seen": "2026-12-12T23:12:45+00:00"
     },
     "2026-12-17 19:00": {
@@ -3018,12 +3030,12 @@
      "first_seen": "2026-12-12T23:12:45+00:00"
     },
     "2026-12-18 19:00": {
-     "avail": 14,
+     "avail": 15,
      "first_seen": "2026-12-12T23:12:45+00:00"
     }
    },
    "first_seen": "2026-12-02T08:29:06+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "That Tap Dance Show"
   },
   "01a236e2-5ae7-7713-958a-e5ce3a47c786": {
@@ -3040,7 +3052,7 @@
     }
    },
    "first_seen": "2026-12-03T10:31:00+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Mixtape with Charles Busch and Travis Moser"
   },
   "01a2373e-d31e-7946-b46b-cf51c4e4ff8d": {
@@ -3052,12 +3064,12 @@
   "01a23870-4493-728d-b796-d2d83baeed48": {
    "dates": {
     "2026-12-17 19:30": {
-     "avail": 3,
+     "avail": 22,
      "first_seen": "2026-12-03T10:31:00+00:00"
     }
    },
    "first_seen": "2026-12-03T10:31:00+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Musica Sacra Classics for Christmas: Ceremony of Carols at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a2387c-c80e-7166-8766-5e058a3d44b2": {
@@ -3102,7 +3114,7 @@
     }
    },
    "first_seen": "2026-12-03T10:31:00+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "A Christmas Carol"
   },
   "01a23c13-6507-7597-ad6e-03d3900d7cb9": {
@@ -3178,7 +3190,7 @@
     }
    },
    "first_seen": "2026-12-05T20:53:55+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Sheba Mason (CBS This Morning), Jason Salmon (30 Rock), Kerri Louise (Last Comic Standing), Craig Gass (Sex and the City), & Mick Thomas (Dry Bar Comedy)!"
   },
   "01a2472f-8ddc-74c7-a0de-3019c28827f8": {
@@ -3201,7 +3213,7 @@
     }
    },
    "first_seen": "2026-12-05T20:53:55+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Tom Van Horn (Last Comic Standing), Jordan Rock (Bupkis), Craig Gass (Sex and the City), Kerrie Louise (Last Comic Standing), & Nick Griffin (Letterman)!"
   },
   "01a24739-0006-7e11-8676-cc5cbf81a2b5": {
@@ -3212,7 +3224,7 @@
     }
    },
    "first_seen": "2026-12-05T20:53:55+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "ChoSen"
   },
   "01a2473a-88c1-7f4d-9d8c-72b8474a6094": {
@@ -3223,7 +3235,7 @@
     }
    },
    "first_seen": "2026-12-05T20:53:55+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "6 Million Jews Didn’t Die For You To"
   },
   "01a2473c-7462-729f-912b-7bc7e891cfe6": {
@@ -3240,7 +3252,7 @@
     }
    },
    "first_seen": "2026-12-05T20:53:55+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "The Whole Shebang"
   },
   "01a24c46-198e-79a3-88ff-22101d5b53c5": {
@@ -3269,7 +3281,7 @@
     }
    },
    "first_seen": "2026-12-07T21:43:54+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Films at the Museum: “Lost City” Screening"
   },
   "01a2521c-f73d-7fb8-bdbc-d3dc80ab012c": {
@@ -3305,12 +3317,12 @@
   "01a25722-063a-751d-9c4d-e37531bd09fc": {
    "dates": {
     "2026-12-17 18:00": {
-     "avail": 13,
+     "avail": 11,
      "first_seen": "2026-12-08T19:34:29+00:00"
     }
    },
    "first_seen": "2026-12-08T19:34:29+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Jonathan Van Meter in Conversation with Amy Schumer: Citizen Kim"
   },
   "01a2574f-9dab-72d5-9428-d1507e86e018": {
@@ -3333,7 +3345,7 @@
     }
    },
    "first_seen": "2026-12-09T17:56:29+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Stella Cole & The Sinfonietta: Merry Christmas, Darling"
   },
   "01a25beb-de92-7d11-a0ce-0faebcf23f52": {
@@ -3343,13 +3355,7 @@
    "name": "OFF THE TOP! With Jason Kravits"
   },
   "01a25c10-40eb-73f4-9f9c-cb986fc4e575": {
-   "dates": {
-    "2026-12-14 20:00": {
-     "alerted_at": "2026-12-11T00:12:15+00:00",
-     "avail": 10,
-     "first_seen": "2026-12-10T07:15:18+00:00"
-    }
-   },
+   "dates": {},
    "first_seen": "2026-12-10T07:15:18+00:00",
    "last_seen": "2026-12-14T16:27:07+00:00",
    "name": "Joel and Julia’s Advent Carolndar with Neil Patrick Harris and Megan Hilty"
@@ -3361,12 +3367,7 @@
    "name": "CHAMBER MUSIC SOCIETY OF LINCOLN CENTER - Bach and Sons: Passing the Torch"
   },
   "01a260e4-e06d-7897-89ba-8595b36ff2f9": {
-   "dates": {
-    "2026-12-14 19:30": {
-     "avail": 18,
-     "first_seen": "2026-12-11T00:12:15+00:00"
-    }
-   },
+   "dates": {},
    "first_seen": "2026-12-11T00:12:15+00:00",
    "last_seen": "2026-12-14T16:27:07+00:00",
    "name": "Juilliard Orchestra and Juilliard Jazz Orchestra Conducted by David Robertson at Lincoln Center"
@@ -3397,12 +3398,12 @@
   "01a2671b-64b1-7a91-8e4a-35d3238cfeb1": {
    "dates": {
     "2026-12-23 19:30": {
-     "avail": 10,
+     "avail": 8,
      "first_seen": "2026-12-12T07:22:07+00:00"
     }
    },
    "first_seen": "2026-12-12T07:22:07+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "The Masterwork Chorus with Orchestra HANDEL Messiah at Stern Auditorium at Carnegie Hall"
   },
   "01a26a7d-7153-7ac1-9699-0ef2e41dc19d": {
@@ -3423,55 +3424,51 @@
      "first_seen": "2026-12-12T23:12:45+00:00"
     },
     "2026-12-17 21:00": {
-     "avail": 0,
+     "alerted_at": "2026-12-16T06:07:26+00:00",
+     "avail": 1,
      "first_seen": "2026-12-12T23:12:45+00:00"
     },
     "2026-12-18 21:00": {
-     "avail": 8,
+     "avail": 0,
      "first_seen": "2026-12-15T12:44:16+00:00"
     },
     "2026-12-19 21:00": {
-     "avail": 7,
+     "avail": 0,
      "first_seen": "2026-12-15T12:44:16+00:00"
     },
     "2026-12-20 17:00": {
-     "avail": 1,
+     "avail": 0,
      "first_seen": "2026-12-15T12:44:16+00:00"
     }
    },
    "first_seen": "2026-12-12T23:12:45+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "The (Very Gay) Christmas Prince"
   },
   "01a26a89-512e-7b14-adf4-2d42b605e588": {
    "dates": {
     "2026-12-19 19:30": {
-     "avail": 18,
+     "avail": 14,
      "first_seen": "2026-12-12T23:12:45+00:00"
     }
    },
    "first_seen": "2026-12-12T23:12:45+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Randy Edelman: American Original at Zankel Hall at Carnegie Hall"
   },
   "01a27040-e182-7c02-baa2-8d3f5c319cc3": {
    "dates": {
     "2026-12-16 19:00": {
-     "avail": 31,
+     "avail": 28,
      "first_seen": "2026-12-14T01:33:14+00:00"
     }
    },
    "first_seen": "2026-12-14T01:33:14+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "America, Know Thyself! Celebrating America’s 250th at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a274b8-1aa9-7d35-a554-e070e1b39960": {
-   "dates": {
-    "2026-12-14 21:30": {
-     "avail": 20,
-     "first_seen": "2026-12-14T16:17:30+00:00"
-    }
-   },
+   "dates": {},
    "first_seen": "2026-12-14T16:17:30+00:00",
    "last_seen": "2026-12-14T16:27:07+00:00",
    "name": "Broadway Barbara's Holiday Spectacular Broadway Barbara's Holiday Spectacular"
@@ -3483,7 +3480,7 @@
      "first_seen": "2026-12-15T12:44:16+00:00"
     },
     "2026-12-19 16:00": {
-     "avail": 15,
+     "avail": 13,
      "first_seen": "2026-12-15T12:44:16+00:00"
     },
     "2026-12-20 16:00": {
@@ -3492,7 +3489,7 @@
     }
    },
    "first_seen": "2026-12-15T12:44:16+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "That Math Show"
   },
   "01a27669-9a38-7620-ab7c-14c7384bd3dc": {
@@ -3503,7 +3500,7 @@
     }
    },
    "first_seen": "2026-12-15T12:44:16+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Celebrating Iconic Women in Pop and Rock Music"
   },
   "01a2766c-21e2-74b1-85af-6f89365c24b0": {
@@ -3525,7 +3522,7 @@
     }
    },
    "first_seen": "2026-10-19T17:18:35+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Improv 4 Kids"
   },
   "48291": {
@@ -3543,12 +3540,12 @@
   "49387": {
    "dates": {
     "2027-01-08 19:00": {
-     "avail": 12,
+     "avail": 11,
      "first_seen": "2026-12-11T00:12:15+00:00"
     }
    },
    "first_seen": "2026-09-28T18:46:46+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Katsura Sunshine's Rakugo"
   },
   "50857": {
@@ -3607,12 +3604,12 @@
   "51775": {
    "dates": {
     "2026-12-17 21:30": {
-     "avail": 20,
+     "avail": 19,
      "first_seen": "2026-12-15T12:44:16+00:00"
     }
    },
    "first_seen": "2026-12-15T12:44:16+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "FILTHY LITTLE CHRISTMAS! A DIVINE HOLIDAY CABARET"
   },
   "51887": {
@@ -3635,7 +3632,7 @@
     }
    },
    "first_seen": "2026-09-02T16:58:25+00:00",
-   "last_seen": "2026-12-15T12:53:52+00:00",
+   "last_seen": "2026-12-16T06:17:00+00:00",
    "name": "Birdland Latin Jazz Orchestra"
   },
   "51922": {
@@ -3663,5 +3660,5 @@
    "name": "Pasquale Grasso Trio"
   }
  },
- "updated_at": "2026-12-15T12:53:52+00:00"
+ "updated_at": "2026-12-16T06:17:00+00:00"
 }
