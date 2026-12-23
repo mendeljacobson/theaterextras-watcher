@@ -1752,7 +1752,7 @@
     }
    },
    "first_seen": "2026-10-21T14:37:51+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "ROYAL THEATRICAL MALE REVUE "
   },
   "01a15ec3-56fa-7278-8385-49c060c897da": {
@@ -2016,12 +2016,28 @@
   "01a17e22-0b9f-75c5-ba12-293cf9d0c2aa": {
    "dates": {
     "2026-12-23 17:30": {
-     "avail": 13,
+     "avail": 12,
      "first_seen": "2026-12-22T21:54:48+00:00"
+    },
+    "2026-12-26 15:00": {
+     "avail": 19,
+     "first_seen": "2026-12-23T15:16:10+00:00"
+    },
+    "2026-12-26 19:00": {
+     "avail": 20,
+     "first_seen": "2026-12-23T15:16:10+00:00"
+    },
+    "2026-12-27 15:00": {
+     "avail": 18,
+     "first_seen": "2026-12-23T15:16:10+00:00"
+    },
+    "2026-12-27 19:00": {
+     "avail": 20,
+     "first_seen": "2026-12-23T15:16:10+00:00"
     }
    },
    "first_seen": "2026-10-27T16:12:42+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "Pre-Existing Condition"
   },
   "01a17e42-e25f-7ef7-a903-908b093179f2": {
@@ -2441,12 +2457,12 @@
   "01a1bbc5-10d4-7d39-bd30-b482096a590e": {
    "dates": {
     "2026-12-23 14:00": {
-     "avail": 11,
+     "avail": 10,
      "first_seen": "2026-12-21T21:45:45+00:00"
     }
    },
    "first_seen": "2026-11-12T19:10:56+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "2:22 A Ghost Story"
   },
   "01a1c0af-1072-7746-b572-bafe2a657d17": {
@@ -2505,7 +2521,7 @@
     }
    },
    "first_seen": "2026-11-09T19:09:34+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "DRMAGDN + INViDA - A VERY EDM XMAS RAVE "
   },
   "01a1c13f-461a-7e42-84f9-a9215aba529b": {
@@ -2721,7 +2737,7 @@
   "01a1f5eb-b2d1-7d13-adcc-f86eb090f3ad": {
    "dates": {
     "2026-12-23 17:00": {
-     "avail": 26,
+     "avail": 31,
      "first_seen": "2026-12-20T20:59:24+00:00"
     },
     "2026-12-23 20:00": {
@@ -2730,7 +2746,7 @@
     }
    },
    "first_seen": "2026-11-20T01:52:47+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "A Kidman Carol"
   },
   "01a1fa80-a2e7-7a90-bc4e-430deff07fa7": {
@@ -2948,10 +2964,26 @@
     "2026-12-26 19:00": {
      "avail": 14,
      "first_seen": "2026-12-22T17:10:37+00:00"
+    },
+    "2026-12-27 19:00": {
+     "avail": 20,
+     "first_seen": "2026-12-23T15:16:10+00:00"
+    },
+    "2026-12-28 19:00": {
+     "avail": 20,
+     "first_seen": "2026-12-23T15:16:10+00:00"
+    },
+    "2026-12-29 19:00": {
+     "avail": 18,
+     "first_seen": "2026-12-23T15:16:10+00:00"
+    },
+    "2026-12-30 19:00": {
+     "avail": 20,
+     "first_seen": "2026-12-23T15:16:10+00:00"
     }
    },
    "first_seen": "2026-12-02T08:29:06+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "That Tap Dance Show"
   },
   "01a236e2-5ae7-7713-958a-e5ce3a47c786": {
@@ -2968,7 +3000,7 @@
     }
    },
    "first_seen": "2026-12-03T10:31:00+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "Mixtape with Charles Busch and Travis Moser"
   },
   "01a2373e-d31e-7946-b46b-cf51c4e4ff8d": {
@@ -3158,7 +3190,7 @@
     }
    },
    "first_seen": "2026-12-07T21:43:54+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "Christine Pedi"
   },
   "01a25637-acab-72d9-8d28-c0ed49ec716c": {
@@ -3249,12 +3281,12 @@
    "dates": {
     "2026-12-23 19:30": {
      "alerted_at": "2026-12-18T19:52:45+00:00",
-     "avail": 49,
+     "avail": 48,
      "first_seen": "2026-12-12T07:22:07+00:00"
     }
    },
    "first_seen": "2026-12-12T07:22:07+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "The Masterwork Chorus with Orchestra HANDEL Messiah at Stern Auditorium at Carnegie Hall"
   },
   "01a26a7d-7153-7ac1-9699-0ef2e41dc19d": {
@@ -3292,10 +3324,26 @@
     "2026-12-26 16:00": {
      "avail": 18,
      "first_seen": "2026-12-22T17:10:37+00:00"
+    },
+    "2026-12-27 16:00": {
+     "avail": 20,
+     "first_seen": "2026-12-23T15:16:10+00:00"
+    },
+    "2026-12-28 16:00": {
+     "avail": 20,
+     "first_seen": "2026-12-23T15:16:10+00:00"
+    },
+    "2026-12-29 16:00": {
+     "avail": 20,
+     "first_seen": "2026-12-23T15:16:10+00:00"
+    },
+    "2026-12-30 16:00": {
+     "avail": 20,
+     "first_seen": "2026-12-23T15:16:10+00:00"
     }
    },
    "first_seen": "2026-12-15T12:44:16+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "That Math Show"
   },
   "01a27669-9a38-7620-ab7c-14c7384bd3dc": {
@@ -3324,7 +3372,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "Tom Van Horn (Last Comic Standing), Jason Choi (Don’t Tell Comedy), Jordan Rock (Bupkis), Vanessa Hollingshead (Comics Unleashed), Mike Yard (The Nightly Show), & JJ Ramirez (Latin Legends of Comedy)!"
   },
   "01a2847b-3090-72b8-a1e8-898b4fa59eeb": {
@@ -3336,7 +3384,7 @@
   "01a2847e-5ea2-7a77-94fe-c5e7e8f541a1": {
    "dates": {
     "2026-12-23 14:00": {
-     "avail": 23,
+     "avail": 24,
      "first_seen": "2026-12-17T16:27:03+00:00"
     },
     "2026-12-24 14:00": {
@@ -3345,24 +3393,24 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "The Gifts of the Magi"
   },
   "01a28482-9103-76bb-a87e-4ed79cf45cba": {
    "dates": {
     "2026-12-24 19:30": {
-     "avail": 9,
+     "avail": 10,
      "first_seen": "2026-12-17T16:27:03+00:00"
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "Kareem Green (Showtime), Marla Schultz (Comics Unleashed), Harrison Greenbaum (America’s Got Talent), & Mike Yard (The Nightly Show)!"
   },
   "01a28484-a2bf-7888-9222-a89de484e938": {
    "dates": {
     "2027-01-15 14:00": {
-     "avail": 19,
+     "avail": 17,
      "first_seen": "2026-12-17T16:27:03+00:00"
     },
     "2027-01-16 14:00": {
@@ -3371,7 +3419,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "  Linda Miller’s  Legendary Ladies of Music"
   },
   "01a28494-982e-7d79-9546-add1e185a1d2": {
@@ -3382,7 +3430,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "National Youth Chorus and National Masterwork Chorus at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a28498-e8aa-7fd9-bbc5-ac9caeb55c28": {
@@ -3393,7 +3441,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "DCINY: Visions of Light at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a2849d-0c8e-7f25-b651-bd3eb1a1be35": {
@@ -3404,7 +3452,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "DCINY: The Music of Sir Karl Jenkins, Celebrating Jonathan Griffith at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a2849f-ad42-7aac-888a-a082cab07765": {
@@ -3415,7 +3463,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "Tom Van Horn (Last Comic Standing), Subhah Agarwal (Westworld), Connor O’Brien (Don’t Tell Comedy), Nick Tilleli (New York Comedy Festival), & Mike Yard (The Nightly Show)!"
   },
   "01a2857b-0bcd-7e70-9382-332e8c90aa18": {
@@ -3427,11 +3475,11 @@
   "01a285af-2cf4-72d1-b208-ca2676824595": {
    "dates": {
     "2026-12-23 14:00": {
-     "avail": 2,
+     "avail": 3,
      "first_seen": "2026-12-18T15:24:58+00:00"
     },
     "2026-12-26 20:00": {
-     "avail": 9,
+     "avail": 8,
      "first_seen": "2026-12-22T21:54:48+00:00"
     },
     "2026-12-27 14:00": {
@@ -3443,22 +3491,23 @@
      "first_seen": "2026-12-22T21:54:48+00:00"
     },
     "2026-12-28 20:00": {
-     "avail": 10,
+     "avail": 9,
      "first_seen": "2026-12-22T21:54:48+00:00"
     },
     "2026-12-29 20:00": {
-     "avail": 10,
+     "avail": 8,
      "first_seen": "2026-12-22T21:54:48+00:00"
     }
    },
    "first_seen": "2026-12-17T20:40:21+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "Christmas Eve in Dikanka"
   },
   "01a285b1-e668-7422-b21d-ba765303771e": {
    "dates": {
     "2026-12-23 14:00": {
-     "avail": 0,
+     "alerted_at": "2026-12-23T15:16:10+00:00",
+     "avail": 1,
      "first_seen": "2026-12-21T00:12:50+00:00"
     },
     "2026-12-23 19:00": {
@@ -3472,7 +3521,7 @@
     }
    },
    "first_seen": "2026-12-17T20:40:21+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "THE FANTASTICKS on Broadway"
   },
   "01a289b7-f836-7379-8de5-d3f79cb6c855": {
@@ -3501,7 +3550,7 @@
     }
    },
    "first_seen": "2026-12-22T02:52:28+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "Imitation of Life"
   },
   "01a29e62-aa4e-723d-91cb-093c5931dc21": {
@@ -3512,13 +3561,56 @@
     }
    },
    "first_seen": "2026-12-22T17:10:37+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "5th Annual Holidays Of Hope: A Christmas Charity Concert"
   },
+  "01a2a369-c1c5-7fee-91ca-42c7f5f34c82": {
+   "dates": {
+    "2026-12-29 21:30": {
+     "avail": 10,
+     "first_seen": "2026-12-23T15:16:10+00:00"
+    }
+   },
+   "first_seen": "2026-12-23T15:16:10+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
+   "name": "Ashley Paul: Hearts Up After Dark"
+  },
+  "01a2a37b-5a80-7b98-b426-1edea2c1340e": {
+   "dates": {
+    "2027-01-18 14:00": {
+     "avail": 50,
+     "first_seen": "2026-12-23T15:19:15+00:00"
+    },
+    "2027-01-18 17:00": {
+     "avail": 50,
+     "first_seen": "2026-12-23T15:19:15+00:00"
+    }
+   },
+   "first_seen": "2026-12-23T15:19:15+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
+   "name": "Asad Mecci's The Sound Underneath"
+  },
   "48015": {
-   "dates": {},
+   "dates": {
+    "2026-12-27 15:00": {
+     "avail": 20,
+     "first_seen": "2026-12-23T15:16:10+00:00"
+    },
+    "2026-12-29 15:00": {
+     "avail": 20,
+     "first_seen": "2026-12-23T15:16:10+00:00"
+    },
+    "2026-12-30 15:00": {
+     "avail": 20,
+     "first_seen": "2026-12-23T15:16:10+00:00"
+    },
+    "2027-01-02 15:00": {
+     "avail": 20,
+     "first_seen": "2026-12-23T15:16:10+00:00"
+    }
+   },
    "first_seen": "2026-10-19T17:18:35+00:00",
-   "last_seen": "2026-12-19T13:44:50+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "Improv 4 Kids"
   },
   "48291": {
@@ -3535,7 +3627,7 @@
     }
    },
    "first_seen": "2026-09-02T16:58:25+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "Dueling Pianos NYC"
   },
   "49387": {
@@ -3546,7 +3638,7 @@
     }
    },
    "first_seen": "2026-09-28T18:46:46+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "Katsura Sunshine's Rakugo"
   },
   "50857": {
@@ -3586,7 +3678,7 @@
     }
    },
    "first_seen": "2026-09-04T14:53:49+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "Andrea McArdle's Broadway on Demand"
   },
   "51421": {
@@ -3633,7 +3725,7 @@
     }
    },
    "first_seen": "2026-09-02T16:58:25+00:00",
-   "last_seen": "2026-12-23T08:04:11+00:00",
+   "last_seen": "2026-12-23T15:25:48+00:00",
    "name": "Birdland Latin Jazz Orchestra"
   },
   "51922": {
@@ -3661,5 +3753,5 @@
    "name": "Pasquale Grasso Trio"
   }
  },
- "updated_at": "2026-12-23T08:04:11+00:00"
+ "updated_at": "2026-12-23T15:25:48+00:00"
 }
