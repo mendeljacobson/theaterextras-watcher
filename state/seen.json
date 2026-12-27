@@ -2936,16 +2936,12 @@
   },
   "01a23387-9740-7750-9ded-b8aba1bc167a": {
    "dates": {
-    "2026-12-27 19:00": {
-     "avail": 1,
-     "first_seen": "2026-12-23T15:16:10+00:00"
-    },
     "2026-12-28 19:00": {
-     "avail": 14,
+     "avail": 12,
      "first_seen": "2026-12-23T15:16:10+00:00"
     },
     "2026-12-29 19:00": {
-     "avail": 15,
+     "avail": 11,
      "first_seen": "2026-12-23T15:16:10+00:00"
     },
     "2026-12-30 19:00": {
@@ -2954,7 +2950,7 @@
     }
    },
    "first_seen": "2026-12-02T08:29:06+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "That Tap Dance Show"
   },
   "01a236e2-5ae7-7713-958a-e5ce3a47c786": {
@@ -2971,7 +2967,7 @@
     }
    },
    "first_seen": "2026-12-03T10:31:00+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "Mixtape with Charles Busch and Travis Moser"
   },
   "01a2373e-d31e-7946-b46b-cf51c4e4ff8d": {
@@ -3029,20 +3025,20 @@
      "first_seen": "2026-12-25T00:03:28+00:00"
     },
     "2027-01-02 17:00": {
-     "avail": 1,
+     "avail": 0,
      "first_seen": "2026-12-25T00:03:28+00:00"
     },
     "2027-01-03 12:00": {
-     "avail": 16,
+     "avail": 15,
      "first_seen": "2026-12-25T18:57:42+00:00"
     },
     "2027-01-03 17:00": {
-     "avail": 11,
+     "avail": 9,
      "first_seen": "2026-12-25T18:57:42+00:00"
     }
    },
    "first_seen": "2026-12-04T07:13:20+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "TILT"
   },
   "01a23ce6-c3a9-78f8-9030-29dff029b4bc": {
@@ -3303,7 +3299,7 @@
      "first_seen": "2026-12-23T15:16:10+00:00"
     },
     "2026-12-29 16:00": {
-     "avail": 18,
+     "avail": 16,
      "first_seen": "2026-12-23T15:16:10+00:00"
     },
     "2026-12-30 16:00": {
@@ -3312,7 +3308,7 @@
     }
    },
    "first_seen": "2026-12-15T12:44:16+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "That Math Show"
   },
   "01a27669-9a38-7620-ab7c-14c7384bd3dc": {
@@ -3369,18 +3365,18 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "  Linda Miller’s  Legendary Ladies of Music"
   },
   "01a28494-982e-7d79-9546-add1e185a1d2": {
    "dates": {
     "2027-02-15 20:00": {
-     "avail": 50,
+     "avail": 49,
      "first_seen": "2026-12-17T16:27:03+00:00"
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "National Youth Chorus and National Masterwork Chorus at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a28498-e8aa-7fd9-bbc5-ac9caeb55c28": {
@@ -3391,7 +3387,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "DCINY: Visions of Light at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a2849d-0c8e-7f25-b651-bd3eb1a1be35": {
@@ -3402,7 +3398,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "DCINY: The Music of Sir Karl Jenkins, Celebrating Jonathan Griffith at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a2849f-ad42-7aac-888a-a082cab07765": {
@@ -3434,7 +3430,7 @@
     }
    },
    "first_seen": "2026-12-17T20:40:21+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "Christmas Eve in Dikanka"
   },
   "01a285b1-e668-7422-b21d-ba765303771e": {
@@ -3445,7 +3441,7 @@
     }
    },
    "first_seen": "2026-12-17T20:40:21+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "THE FANTASTICKS on Broadway"
   },
   "01a289b7-f836-7379-8de5-d3f79cb6c855": {
@@ -3480,7 +3476,7 @@
     }
    },
    "first_seen": "2026-12-22T17:10:37+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "5th Annual Holidays Of Hope: A Christmas Charity Concert"
   },
   "01a2a369-c1c5-7fee-91ca-42c7f5f34c82": {
@@ -3491,7 +3487,7 @@
     }
    },
    "first_seen": "2026-12-23T15:16:10+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "Ashley Paul: Hearts Up After Dark"
   },
   "01a2a37b-5a80-7b98-b426-1edea2c1340e": {
@@ -3506,7 +3502,7 @@
     }
    },
    "first_seen": "2026-12-23T15:19:15+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "Asad Mecci's The Sound Underneath"
   },
   "01a2a424-c7d3-7309-93eb-18b1c01cb70f": {
@@ -3520,20 +3516,16 @@
      "first_seen": "2026-12-23T20:43:46+00:00"
     },
     "2026-12-31 12:00": {
-     "avail": 32,
+     "avail": 27,
      "first_seen": "2026-12-23T20:43:46+00:00"
     }
    },
    "first_seen": "2026-12-23T20:43:46+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "The Little Match Girl"
   },
   "01a2a8a5-7338-768d-b0ae-7c04bc628c22": {
    "dates": {
-    "2026-12-27 19:30": {
-     "avail": 0,
-     "first_seen": "2026-12-24T20:05:36+00:00"
-    },
     "2026-12-28 19:00": {
      "avail": 0,
      "first_seen": "2026-12-25T00:03:28+00:00"
@@ -3572,7 +3564,7 @@
     }
    },
    "first_seen": "2026-12-24T20:05:36+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "Wild Rose"
   },
   "01a2b284-ccaa-7db5-9de4-c37b58351ef7": {
@@ -3594,7 +3586,7 @@
     }
    },
    "first_seen": "2026-12-27T15:54:43+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "Matt Doyle"
   },
   "48015": {
@@ -3613,7 +3605,7 @@
     }
    },
    "first_seen": "2026-10-19T17:18:35+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "Improv 4 Kids"
   },
   "48291": {
@@ -3641,7 +3633,7 @@
     }
    },
    "first_seen": "2026-09-28T18:46:46+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "Katsura Sunshine's Rakugo"
   },
   "50857": {
@@ -3681,7 +3673,7 @@
     }
    },
    "first_seen": "2026-09-04T14:53:49+00:00",
-   "last_seen": "2026-12-27T20:23:07+00:00",
+   "last_seen": "2026-12-27T23:59:47+00:00",
    "name": "Andrea McArdle's Broadway on Demand"
   },
   "51421": {
@@ -3756,5 +3748,5 @@
    "name": "Pasquale Grasso Trio"
   }
  },
- "updated_at": "2026-12-27T20:23:07+00:00"
+ "updated_at": "2026-12-27T23:59:47+00:00"
 }
