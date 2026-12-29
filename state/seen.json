@@ -1745,12 +1745,7 @@
    "name": "American Symphony Orchestra - Mozart & Friends"
   },
   "01a15ebd-2104-7759-8af4-4e2d42d15fd8": {
-   "dates": {
-    "2026-12-27 21:00": {
-     "avail": 16,
-     "first_seen": "2026-12-15T12:44:16+00:00"
-    }
-   },
+   "dates": {},
    "first_seen": "2026-10-21T14:37:51+00:00",
    "last_seen": "2026-12-27T20:23:07+00:00",
    "name": "ROYAL THEATRICAL MALE REVUE "
@@ -2016,15 +2011,15 @@
   "01a17e22-0b9f-75c5-ba12-293cf9d0c2aa": {
    "dates": {
     "2026-12-29 15:00": {
-     "avail": 16,
+     "avail": 15,
      "first_seen": "2026-12-28T22:00:55+00:00"
     },
     "2026-12-29 19:00": {
-     "avail": 20,
+     "avail": 19,
      "first_seen": "2026-12-28T22:00:55+00:00"
     },
     "2026-12-30 19:00": {
-     "avail": 19,
+     "avail": 17,
      "first_seen": "2026-12-28T22:00:55+00:00"
     },
     "2027-01-02 15:00": {
@@ -2041,7 +2036,7 @@
     }
    },
    "first_seen": "2026-10-27T16:12:42+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "Pre-Existing Condition"
   },
   "01a17e42-e25f-7ef7-a903-908b093179f2": {
@@ -2731,16 +2726,16 @@
   "01a1f5eb-b2d1-7d13-adcc-f86eb090f3ad": {
    "dates": {
     "2026-12-29 20:00": {
-     "avail": 20,
+     "avail": 16,
      "first_seen": "2026-12-28T22:08:28+00:00"
     },
     "2026-12-30 20:00": {
-     "avail": 20,
+     "avail": 17,
      "first_seen": "2026-12-28T22:08:59+00:00"
     }
    },
    "first_seen": "2026-11-20T01:52:47+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "A Kidman Carol"
   },
   "01a1fa80-a2e7-7a90-bc4e-430deff07fa7": {
@@ -2965,7 +2960,7 @@
     }
    },
    "first_seen": "2026-12-02T08:29:06+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "That Tap Dance Show"
   },
   "01a236e2-5ae7-7713-958a-e5ce3a47c786": {
@@ -2982,7 +2977,7 @@
     }
    },
    "first_seen": "2026-12-03T10:31:00+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "Mixtape with Charles Busch and Travis Moser"
   },
   "01a2373e-d31e-7946-b46b-cf51c4e4ff8d": {
@@ -3053,7 +3048,7 @@
     }
    },
    "first_seen": "2026-12-04T07:13:20+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "TILT"
   },
   "01a23ce6-c3a9-78f8-9030-29dff029b4bc": {
@@ -3177,12 +3172,7 @@
    "name": "Other Bodies"
   },
   "01a2526b-66ba-7c3a-b60d-36c4bf867abb": {
-   "dates": {
-    "2026-12-27 19:00": {
-     "avail": 13,
-     "first_seen": "2026-12-19T17:50:11+00:00"
-    }
-   },
+   "dates": {},
    "first_seen": "2026-12-07T21:43:54+00:00",
    "last_seen": "2026-12-27T20:23:07+00:00",
    "name": "Christine Pedi"
@@ -3310,7 +3300,7 @@
   "01a27657-f167-74b2-b7fa-8948cbafbe0c": {
    "dates": {
     "2026-12-29 16:00": {
-     "avail": 16,
+     "avail": 12,
      "first_seen": "2026-12-23T15:16:10+00:00"
     },
     "2026-12-30 16:00": {
@@ -3319,7 +3309,7 @@
     }
    },
    "first_seen": "2026-12-15T12:44:16+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "That Math Show"
   },
   "01a27669-9a38-7620-ab7c-14c7384bd3dc": {
@@ -3376,7 +3366,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "  Linda Miller’s  Legendary Ladies of Music"
   },
   "01a28494-982e-7d79-9546-add1e185a1d2": {
@@ -3387,7 +3377,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "National Youth Chorus and National Masterwork Chorus at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a28498-e8aa-7fd9-bbc5-ac9caeb55c28": {
@@ -3398,7 +3388,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "DCINY: Visions of Light at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a2849d-0c8e-7f25-b651-bd3eb1a1be35": {
@@ -3409,7 +3399,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "DCINY: The Music of Sir Karl Jenkins, Celebrating Jonathan Griffith at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a2849f-ad42-7aac-888a-a082cab07765": {
@@ -3432,7 +3422,7 @@
     }
    },
    "first_seen": "2026-12-17T20:40:21+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "Christmas Eve in Dikanka"
   },
   "01a285b1-e668-7422-b21d-ba765303771e": {
@@ -3489,7 +3479,7 @@
     }
    },
    "first_seen": "2026-12-23T15:16:10+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "Ashley Paul: Hearts Up After Dark"
   },
   "01a2a37b-5a80-7b98-b426-1edea2c1340e": {
@@ -3504,7 +3494,7 @@
     }
    },
    "first_seen": "2026-12-23T15:19:15+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "Asad Mecci's The Sound Underneath"
   },
   "01a2a424-c7d3-7309-93eb-18b1c01cb70f": {
@@ -3514,7 +3504,7 @@
      "first_seen": "2026-12-23T20:43:46+00:00"
     },
     "2026-12-30 19:00": {
-     "avail": 27,
+     "avail": 25,
      "first_seen": "2026-12-23T20:43:46+00:00"
     },
     "2026-12-31 12:00": {
@@ -3523,7 +3513,7 @@
     }
    },
    "first_seen": "2026-12-23T20:43:46+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "The Little Match Girl"
   },
   "01a2a8a5-7338-768d-b0ae-7c04bc628c22": {
@@ -3572,12 +3562,12 @@
   "01a2b284-ccaa-7db5-9de4-c37b58351ef7": {
    "dates": {
     "2027-01-02 17:00": {
-     "avail": 16,
+     "avail": 4,
      "first_seen": "2026-12-28T22:00:55+00:00"
     }
    },
    "first_seen": "2026-12-26T15:52:57+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "TJ Salta Presents UNITY- Together We are Magic"
   },
   "01a2b7e0-df4c-78d5-aa4f-673fc825d627": {
@@ -3592,7 +3582,7 @@
     }
    },
    "first_seen": "2026-12-27T15:54:43+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "Matt Doyle"
   },
   "48015": {
@@ -3611,7 +3601,7 @@
     }
    },
    "first_seen": "2026-10-19T17:18:35+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "Improv 4 Kids"
   },
   "48291": {
@@ -3629,12 +3619,12 @@
   "49387": {
    "dates": {
     "2027-01-08 19:00": {
-     "avail": 4,
+     "avail": 3,
      "first_seen": "2026-12-11T00:12:15+00:00"
     }
    },
    "first_seen": "2026-09-28T18:46:46+00:00",
-   "last_seen": "2026-12-28T22:10:29+00:00",
+   "last_seen": "2026-12-29T04:18:31+00:00",
    "name": "Katsura Sunshine's Rakugo"
   },
   "50857": {
@@ -3714,12 +3704,7 @@
    "name": "Donna McKechnie"
   },
   "51891": {
-   "dates": {
-    "2026-12-27 22:30": {
-     "avail": 5,
-     "first_seen": "2026-12-05T20:53:55+00:00"
-    }
-   },
+   "dates": {},
    "first_seen": "2026-09-02T16:58:25+00:00",
    "last_seen": "2026-12-27T20:23:07+00:00",
    "name": "Birdland Latin Jazz Orchestra"
@@ -3749,5 +3734,5 @@
    "name": "Pasquale Grasso Trio"
   }
  },
- "updated_at": "2026-12-28T22:10:29+00:00"
+ "updated_at": "2026-12-29T04:18:31+00:00"
 }
