@@ -2024,7 +2024,7 @@
     }
    },
    "first_seen": "2026-10-27T16:12:42+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "Pre-Existing Condition"
   },
   "01a17e42-e25f-7ef7-a903-908b093179f2": {
@@ -2131,7 +2131,7 @@
     }
    },
    "first_seen": "2026-10-28T16:40:44+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "What White People Wanted To Know About Black People So They watched Bill Cosby"
   },
   "01a18398-c685-722d-9f54-1e30f6f8cd6c": {
@@ -2783,7 +2783,7 @@
     }
    },
    "first_seen": "2026-11-24T01:44:23+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "It's a Wonderful Life: A Live Radio Play on BROADWAY"
   },
   "01a20a66-a7b2-7193-b7ad-f0559d49fb41": {
@@ -2950,7 +2950,7 @@
     }
    },
    "first_seen": "2026-12-02T08:29:06+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "That Tap Dance Show"
   },
   "01a236e2-5ae7-7713-958a-e5ce3a47c786": {
@@ -2967,7 +2967,7 @@
     }
    },
    "first_seen": "2026-12-03T10:31:00+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "Mixtape with Charles Busch and Travis Moser"
   },
   "01a2373e-d31e-7946-b46b-cf51c4e4ff8d": {
@@ -3036,12 +3036,12 @@
     },
     "2027-01-03 17:00": {
      "alerted_at": "2026-12-30T21:40:59+00:00",
-     "avail": 24,
+     "avail": 22,
      "first_seen": "2026-12-25T18:57:42+00:00"
     }
    },
    "first_seen": "2026-12-04T07:13:20+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "TILT"
   },
   "01a23ce6-c3a9-78f8-9030-29dff029b4bc": {
@@ -3262,7 +3262,7 @@
     }
    },
    "first_seen": "2026-12-11T00:12:15+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "Creation Story"
   },
   "01a2663d-c230-71ba-8901-505e3c9bebfa": {
@@ -3319,7 +3319,7 @@
     }
    },
    "first_seen": "2026-12-15T12:44:16+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "That Math Show"
   },
   "01a27669-9a38-7620-ab7c-14c7384bd3dc": {
@@ -3376,7 +3376,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "  Linda Miller’s  Legendary Ladies of Music"
   },
   "01a28494-982e-7d79-9546-add1e185a1d2": {
@@ -3387,7 +3387,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "National Youth Chorus and National Masterwork Chorus at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a28498-e8aa-7fd9-bbc5-ac9caeb55c28": {
@@ -3398,7 +3398,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "DCINY: Visions of Light at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a2849d-0c8e-7f25-b651-bd3eb1a1be35": {
@@ -3409,7 +3409,7 @@
     }
    },
    "first_seen": "2026-12-17T16:27:03+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "DCINY: The Music of Sir Karl Jenkins, Celebrating Jonathan Griffith at Stern Auditorium/Perelman Stage at Carnegie Hall"
   },
   "01a2849f-ad42-7aac-888a-a082cab07765": {
@@ -3425,12 +3425,7 @@
    "name": "Rohit Gravity Album Show"
   },
   "01a285af-2cf4-72d1-b208-ca2676824595": {
-   "dates": {
-    "2026-12-29 20:00": {
-     "avail": 0,
-     "first_seen": "2026-12-22T21:54:48+00:00"
-    }
-   },
+   "dates": {},
    "first_seen": "2026-12-17T20:40:21+00:00",
    "last_seen": "2026-12-29T20:20:28+00:00",
    "name": "Christmas Eve in Dikanka"
@@ -3472,12 +3467,7 @@
    "name": "5th Annual Holidays Of Hope: A Christmas Charity Concert"
   },
   "01a2a369-c1c5-7fee-91ca-42c7f5f34c82": {
-   "dates": {
-    "2026-12-29 21:30": {
-     "avail": 8,
-     "first_seen": "2026-12-23T15:16:10+00:00"
-    }
-   },
+   "dates": {},
    "first_seen": "2026-12-23T15:16:10+00:00",
    "last_seen": "2026-12-29T12:31:44+00:00",
    "name": "Ashley Paul: Hearts Up After Dark"
@@ -3494,7 +3484,7 @@
     }
    },
    "first_seen": "2026-12-23T15:19:15+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "Asad Mecci's The Sound Underneath"
   },
   "01a2a424-c7d3-7309-93eb-18b1c01cb70f": {
@@ -3505,19 +3495,11 @@
     }
    },
    "first_seen": "2026-12-23T20:43:46+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "The Little Match Girl"
   },
   "01a2a8a5-7338-768d-b0ae-7c04bc628c22": {
    "dates": {
-    "2026-12-29 14:00": {
-     "avail": 0,
-     "first_seen": "2026-12-25T18:57:42+00:00"
-    },
-    "2026-12-29 19:30": {
-     "avail": 0,
-     "first_seen": "2026-12-25T18:57:42+00:00"
-    },
     "2026-12-30 14:00": {
      "avail": 0,
      "first_seen": "2026-12-25T18:57:42+00:00"
@@ -3555,7 +3537,7 @@
     }
    },
    "first_seen": "2026-12-26T15:52:57+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "TJ Salta Presents UNITY- Together We are Magic"
   },
   "01a2b7e0-df4c-78d5-aa4f-673fc825d627": {
@@ -3577,7 +3559,7 @@
     }
    },
    "first_seen": "2026-10-19T17:18:35+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "Improv 4 Kids"
   },
   "48291": {
@@ -3594,7 +3576,7 @@
     }
    },
    "first_seen": "2026-09-02T16:58:25+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "Dueling Pianos NYC"
   },
   "49387": {
@@ -3605,7 +3587,7 @@
     }
    },
    "first_seen": "2026-09-28T18:46:46+00:00",
-   "last_seen": "2026-12-30T21:50:34+00:00",
+   "last_seen": "2026-12-31T02:05:09+00:00",
    "name": "Katsura Sunshine's Rakugo"
   },
   "50857": {
@@ -3710,5 +3692,5 @@
    "name": "Pasquale Grasso Trio"
   }
  },
- "updated_at": "2026-12-30T21:50:34+00:00"
+ "updated_at": "2026-12-31T02:05:09+00:00"
 }
